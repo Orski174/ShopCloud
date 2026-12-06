@@ -1,6 +1,6 @@
 # ShopCloud Code-Based Technical Analysis
 
-This analysis is based on the repository contents under `C:\Users\Bassam\git\ShopCloud` as inspected on 2026-05-01. It intentionally separates implemented code from scaffolded or planned architecture. The PDFs in the repository were not used as implementation evidence.
+This analysis is based on the repository contents as inspected on 2026-05-01. It intentionally separates implemented code from scaffolded or planned architecture. The PDFs in the repository were not used as implementation evidence.
 
 ## 1. Executive Summary
 

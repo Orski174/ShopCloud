@@ -11,10 +11,10 @@ DEPLOYMENT STATUS: ✅ COMPLETE
 QUICK REFERENCE
 ================
 
-AWS Account:        647731194663
+AWS Account:        <aws-account-id>
 Region:             us-east-1
 Repository:         https://github.com/Orski174/ShopCloud
-GitHub OIDC Role:   arn:aws:iam::647731194663:role/shopcloud-github-actions-dev
+GitHub OIDC Role:   arn:aws:iam::<aws-account-id>:role/shopcloud-github-actions-dev
 
 Dev Infrastructure:
   • ECS Cluster: shopcloud-dev
@@ -30,7 +30,7 @@ IMMEDIATE NEXT STEPS
 1. Add GitHub Secrets
    URL: https://github.com/Orski174/ShopCloud/settings/secrets/actions
    
-   DEV_DEPLOY_ROLE_ARN = arn:aws:iam::647731194663:role/shopcloud-github-actions-dev
+   DEV_DEPLOY_ROLE_ARN = arn:aws:iam::<aws-account-id>:role/shopcloud-github-actions-dev
 
 2. Build & Push Docker Images to ECR
    (See FINAL_STATUS.md for detailed commands)
